@@ -2,7 +2,7 @@
 
 ## Sistema de Administración de Gimnasio (Gym Admin)
 
-El siguiente diagrama representa el diseño de la base de datos relacional del sistema Gym Admin, utilizando MySQL.
+El siguiente diagrama representa el diseño de la base de datos relacional del sistema Gym Admin, utilizando MariaDB.
 
 ```mermaid
 erDiagram
